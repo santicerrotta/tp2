@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Constantino Menta">
+    <title>Wyoming Burgers - Extras</title>
+    <link rel="stylesheet" href="wyom.css">
+</head>
+<body>
+
+    <header>
+        <img src="https://img.icons8.com/ios-filled/50/000000/menu--v1.png" 
+     alt="Menú" 
+     style="width: 30px; cursor: pointer;" 
+     onclick="toggleMenu()">
+     <div id="menu" style="display: none; border: 1px solid rgb(3, 3, 150); padding: 10px; width: 100px;">
+        <a href="https://www.instagram.com/wyomingburgers/?hl=es">Contactanos</a><br>
+        <a href="https://www.google.com/maps/place/wyoming+hamburguesas/data=!4m2!3m1!1s0x943299cb84dde633:0x8da7b321eec33e8f?sa=X&ved=1t:242&ictx=111">Ubicacion</a><br>
+      </div>
+      <script>
+        function toggleMenu() {
+          const menu = document.getElementById("menu");
+          menu.style.display = menu.style.display === "none" ? "block" : "none";
+        }
+      </script>
+            <a href="../index.html"><h1>Wyoming Burgers</h1></a>
+    </header>
+
+    <main>
+        <section class="productos">
+            <div class="producto">
+                <img src="assets/papas.png" alt="Papas con cheddar">
+                <div class="nombre">Papas con queso cheddar</div>
+            </div>
+
+            <div class="producto">
+                <img src="assets/aros.png" alt="Aros de cebolla">
+                <div class="nombre">Aros de cebolla</div>
+            </div>
+
+            <div class="producto">
+                <img src="assets/nuggets.png" alt="Nuggets de pollo">
+                <div class="nombre">Nuggets de pollo</div>
+            </div>
+
+            <div class="producto">
+                <img src="assets/salsas.png" alt="Salsas">
+                <div class="nombre">Salsas</div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

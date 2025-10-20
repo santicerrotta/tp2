@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menú de Hamburguesas</title>
+  <meta name="author" content="Federico Carballo">
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+    <header>
+        <img src="https://img.icons8.com/ios-filled/50/000000/menu--v1.png" 
+     alt="Menú" 
+     style="width: 30px; cursor: pointer;" 
+     onclick="toggleMenu()">
+     <div id="menu" style="display: none; border: 1px solid rgb(3, 3, 150); padding: 10px; width: 100px;">
+        <a href="https://www.instagram.com/wyomingburgers/?hl=es">Contactanos</a><br>
+        <a href="https://www.google.com/maps/place/wyoming+hamburguesas/data=!4m2!3m1!1s0x943299cb84dde633:0x8da7b321eec33e8f?sa=X&ved=1t:242&ictx=111">Ubicacion</a><br>
+      </div>
+      <script>
+        function toggleMenu() {
+          const menu = document.getElementById("menu");
+          menu.style.display = menu.style.display === "none" ? "block" : "none";
+        }
+      </script>
+            <a href="../index.html"><h1>Wyoming Burgers</h1></a>
+    </header>
+
+  <section class="menu">
+    <div class="hamburguesa">
+      <img src="assets/image2.png" alt="Wyoming Burger">
+      <h2>Wyoming</h2>
+      <p>Carne de res ahumada, queso cheddar, cebolla caramelizada y salsa barbacoa casera.</p>
+    </div>
+    <div class="hamburguesa">
+      <img src="assets/image4.png" alt="Bacon Triple" height="200px">
+      <h2>Bacon Triple</h2>
+      <p>Triple carne, triple queso, y una generosa porción de tocino crujiente.</p>
+    </div>
+    <div class="hamburguesa">
+      <img src="assets/image3.png" alt="Masachussetts Burger">
+      <h2>Masachussetts</h2>
+      <p>Inspirada en el noreste: carne angus, queso suizo, lechuga fresca y mostaza dijon.</p>
+    </div>
+    <div class="hamburguesa">
+      <img src="assets/image1.png" alt="Clásica">
+      <h2>Clásica</h2>
+      <p>La tradicional: carne jugosa, tomate, lechuga, queso americano y ketchup.</p>
+    </div>
+  </section>
+</body>
+</html>

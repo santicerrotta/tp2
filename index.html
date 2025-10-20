@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bienvenido al sitio web de Wyoming Burgers, el lugar donde el antojo se convierte en una experiencia deliciosa. Aquí vas a encontrar todo lo que te gusta: hamburguesas jugosas, bebidas bien frías y acompañamientos irresistibles como papas, nachos y más. El sitio está pensado para que puedas navegar de forma rápida y sencilla, ya sea que estés en tu celular o en tu compu.
+
+    Cada sección del menú está organizada de forma clara, con fotos que te harán agua la boca y descripciones que te ayudarán a elegir lo que se te antoje. Además, podés hacer tu pedido online en pocos clics y encontrar la sucursal más cercana sin complicaciones.
+    
+    Wyoming Burgers no es solo comida rápida, es comida con personalidad. Y este sitio es el reflejo de eso: directo, sabroso y con toda la onda. ¡Entrá, elegí lo tuyo y dejá que el sabor hable por sí solo!">
+    <meta name="keywords" content="hamburguesas artesanales, comida rápida, papas fritas, bebidas frías, acompañamientos, pedido online, comida deliciosa, sucursales Wyoming, hamburguesas jugosas, menú irresistible">
+    <meta name="author" content="Santino Cerrotta">
+    <link rel="stylesheet" href="style.css">
+    <title>Wyoming Burgers</title>
+</head>
+<body>
+    <header>
+        <img src="https://img.icons8.com/ios-filled/50/000000/menu--v1.png" 
+     alt="Menú" 
+     style="width: 30px; cursor: pointer;" 
+     onclick="toggleMenu()">
+     <div id="menu" style="display: none; border: 1px solid rgb(3, 3, 150); padding: 10px; width: 100px;">
+        <a href="https://www.instagram.com/wyomingburgers/?hl=es">Contactanos</a><br>
+        <a href="https://www.google.com/maps/place/wyoming+hamburguesas/data=!4m2!3m1!1s0x943299cb84dde633:0x8da7b321eec33e8f?sa=X&ved=1t:242&ictx=111">Ubicacion</a><br>
+      </div>
+      <script>
+        function toggleMenu() {
+          const menu = document.getElementById("menu");
+          menu.style.display = menu.style.display === "none" ? "block" : "none";
+        }
+      </script>
+            <h1>Wyoming Burgers</h1>
+    </header>
+    <main>
+        <section>
+           <table>
+            <tr>
+                <td>
+                  <div style="position: relative; display: inline-block; border: 3px solid red;">
+                    <a href="./Hamburgesas/index.html"><img src="assets/image1.png" alt="Hamburguesa" style="width: 400px; height: 365px;"></a>                     
+                    <a href="./Hamburgesas/index.html"><h2>Hamburguesas</h2></a>
+                  </div>
+                </td>
+                <td>
+                  <div style="position: relative; display: inline-block; border: 3px solid red;">
+                    <a href="./Extras/wyoming.html"><img src="assets/image2.png" alt="Nachos" style="width: 480px; height: 365px;"></a>
+                      <a href="./Extras/wyoming.html"><h2>
+                        Extras
+                      </h2></a>
+                  </div>
+                </td>
+                <td>
+                  <div style="position: relative; display: inline-block; border: 3px solid red;">
+                    <a href="Gaseosas/gaseosas.html"><img src="assets/image3.png" alt="Gaseosas" style="width: 440px; height: 365px;"></a>
+                      <a href="Gaseosas/gaseosas.html"><h2>
+                        Gaseosas
+                      </h2></a>
+                  </div>
+                </td>
+              </tr>
+            </table>
+        </section>  
+    </main>
+</body>
+</html>

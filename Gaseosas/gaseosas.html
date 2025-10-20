@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wyoming Burgers - Bebidas</title>
+  <meta name="author" content="Francisco Citati">
+  <link rel="stylesheet" href="gaseosas.css">
+</head>
+<body>
+
+  <header>
+    <img src="https://img.icons8.com/ios-filled/50/000000/menu--v1.png" 
+ alt="Menú" 
+ style="width: 30px; cursor: pointer;" 
+ onclick="toggleMenu()">
+ <div id="menu" style="display: none; border: 1px solid rgb(3, 3, 150); padding: 10px; width: 100px;">
+    <a href="https://www.instagram.com/wyomingburgers/?hl=es">Contactanos</a><br>
+    <a href="https://www.google.com/maps/place/wyoming+hamburguesas/data=!4m2!3m1!1s0x943299cb84dde633:0x8da7b321eec33e8f?sa=X&ved=1t:242&ictx=111">Ubicacion</a><br>
+  </div>
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("menu");
+      menu.style.display = menu.style.display === "none" ? "block" : "none";
+    }
+  </script>
+        <a href="../index.html"><h1>Wyoming Burgers</h1></a>
+</header>
+
+  <main class="contenedor-productos">
+    <div class="producto">
+      <img src="assets/gaseosa1.png" alt="Coca Cola">
+      <div class="texto-superpuesto">Coca Cola</div>
+    </div>
+    <div class="producto">
+      <img src="assets/gaseosa2.png" alt="Sprite" style="height: 250px; width: 300px;">
+      <div class="texto-superpuesto">Sprite</div>
+    </div>
+    <div class="producto">
+      <img src="assets/gaseosa3.png" alt="Fanta" style="height: 245px;">
+      <div class="texto-superpuesto">Fanta</div>
+    </div>
+    <div class="producto">
+      <img src="assets/gaseosa4.png" alt="Cerveza" style="height: 245px;">
+      <div class="texto-superpuesto">Cerveza</div>
+    </div>
+    <div class="producto">
+      <img src="assets/gaseosa5.png" alt="Agua" style="height: 250px;">
+      <div class="texto-superpuesto">Agua</div>
+    </div>
+    <div class="producto">
+      <img src="assets/gaseosa6.png" alt="Aquarius" style="height: 300px;">
+      <div class="texto-superpuesto">Aquarius</div>
+    </div>
+    <div class="producto">
+      <img src="assets/gaseosa7.png" alt="Limonada" style="height: 300px;">
+      <div class="texto-superpuesto">Limonada</div>
+    </div>
+    
+  </main>
+
+</body>
+</html>

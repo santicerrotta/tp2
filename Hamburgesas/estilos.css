@@ -1,0 +1,57 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+header{
+    background-color: red;
+    height: 250px;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    color: rgb(3, 3, 150);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+  }
+  
+  .menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+  
+  .hamburguesa {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s ease;
+  }
+  
+  .hamburguesa:hover {
+    transform: scale(1.05);
+  }
+  
+  .hamburguesa img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+  }
+  
+  .hamburguesa h2 {
+    color: #e74c3c;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+  }
+  
+  .hamburguesa p {
+    font-size: 0.95em;
+    color: #555;
+  }
+  
